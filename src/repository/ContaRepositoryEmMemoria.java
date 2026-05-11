@@ -6,19 +6,8 @@ import java.util.List;
 import java.util.Map;
 import java.util.Optional;
 import java.util.stream.Collectors;
-
 import model.Conta;
 
-/**
- * ╔══════════════════════════════════════════════════╗
- * ║  CONCEITO: IMPLEMENTAÇÃO DE INTERFACE            ║
- * ║                                                  ║
- * ║  Esta classe IMPLEMENTA o contrato definido      ║
- * ║  em ContaRepository. Se amanhã quisermos         ║
- * ║  salvar em banco de dados, criamos outra         ║
- * ║  implementação — o BancoService não muda nada.   ║
- * ╚══════════════════════════════════════════════════╝
- */
 public class ContaRepositoryEmMemoria implements ContaRepository {
 
     // HashMap<K, V>: Generics garantem tipo seguro em compile-time

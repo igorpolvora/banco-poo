@@ -5,22 +5,9 @@ import java.time.format.DateTimeFormatter;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
-
 import enums.TipoTransacao;
 import exception.SaldoInsuficienteException;
 
-/**
- * ╔══════════════════════════════════════════════════╗
- * ║  CONCEITOS: ABSTRAÇÃO + HERANÇA + POLIMORFISMO   ║
- * ║                                                  ║
- * ║  • abstract class: não pode ser instanciada      ║
- * ║    diretamente — serve de molde para subclasses  ║
- * ║  • abstract method: obriga subclasses a          ║
- * ║    implementar sua própria versão                ║
- * ║  • template method: método concreto que          ║
- * ║    chama métodos abstratos (padrão GoF)          ║
- * ╚══════════════════════════════════════════════════╝
- */
 public abstract class Conta {
 
     // ─── Atributos compartilhados por TODOS os tipos de conta ────────────────

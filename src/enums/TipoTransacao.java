@@ -1,12 +1,5 @@
 package enums;
 
-/**
- * ╔══════════════════════════════════════════════════╗
- * ║  CONCEITO: ENUM COM COMPORTAMENTO                ║
- * ║  Enum não é só uma lista de constantes —        ║
- * ║  pode ter atributos, construtor e métodos.       ║
- * ╚══════════════════════════════════════════════════╝
- */
 public enum TipoTransacao {
 
     // Cada constante chama o construtor com seus próprios valores

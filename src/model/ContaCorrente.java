@@ -1,14 +1,5 @@
 package model;
 
-/**
- * ╔══════════════════════════════════════════════════╗
- * ║  CONCEITO: HERANÇA + POLIMORFISMO (subclasse 1)  ║
- * ║                                                  ║
- * ║  ContaCorrente HERDA tudo de Conta e             ║
- * ║  IMPLEMENTA os métodos abstratos com sua         ║
- * ║  própria lógica de negócio.                      ║
- * ╚══════════════════════════════════════════════════╝
- */
 public class ContaCorrente extends Conta {
 
     // Atributo exclusivo da ContaCorrente (não existe em ContaPoupanca)

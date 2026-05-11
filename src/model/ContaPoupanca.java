@@ -1,13 +1,5 @@
 package model;
 
-/**
- * ╔══════════════════════════════════════════════════╗
- * ║  CONCEITO: HERANÇA + POLIMORFISMO (subclasse 2)  ║
- * ║                                                  ║
- * ║  Mesma superclasse (Conta), comportamento        ║
- * ║  completamente diferente — isso é polimorfismo.  ║
- * ╚══════════════════════════════════════════════════╝
- */
 public class ContaPoupanca extends Conta {
 
     private final double taxaRendimento; // % mensal de rendimento

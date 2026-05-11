@@ -5,23 +5,11 @@ import java.util.List;
 import java.util.Map;
 import java.util.NoSuchElementException;
 import java.util.stream.Collectors;
-
 import exception.SaldoInsuficienteException;
 import model.Conta;
 import repository.ContaRepository;
 
-/**
- * ╔══════════════════════════════════════════════════╗
- * ║  CONCEITOS: GENERICS + STREAMS + SOLID           ║
- * ║                                                  ║
- * ║  • Single Responsibility (S): esta classe        ║
- * ║    só orquestra operações bancárias.             ║
- * ║  • Dependency Inversion (D): recebe              ║
- * ║    ContaRepository (interface) no construtor     ║
- * ║    → injeção de dependência manual.              ║
- * ║  • Generics no método buscarPorTipo<T>.          ║
- * ╚══════════════════════════════════════════════════╝
- */
+
 public class BancoService {
 
     // Depende da INTERFACE, não da implementação concreta (SOLID — D)

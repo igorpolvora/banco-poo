@@ -1,12 +1,5 @@
 package model;
 
-/**
- * ╔══════════════════════════════════════════════════╗
- * ║  CONCEITO: ENCAPSULAMENTO                        ║
- * ║  Atributos são private → só acessíveis via       ║
- * ║  getters/setters, que controlam o acesso.        ║
- * ╚══════════════════════════════════════════════════╝
- */
 public class Cliente {
 
     // ENCAPSULAMENTO: atributos privados — ninguém acessa diretamente de fora

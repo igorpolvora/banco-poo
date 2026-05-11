@@ -8,14 +8,7 @@ import repository.ContaRepository;
 import repository.ContaRepositoryEmMemoria;
 import service.BancoService;
 
-/**
- * ╔══════════════════════════════════════════════════╗
- * ║  MAIN: todos os conceitos em ação               ║
- * ║                                                  ║
- * ║  Execute este arquivo e observe no console       ║
- * ║  cada conceito de POO funcionando na prática.    ║
- * ╚══════════════════════════════════════════════════╝
- */
+
 public class Main {
 
     public static void main(String[] args) {
@@ -25,7 +18,7 @@ public class Main {
         System.out.println("══════════════════════════════════════════\n");
 
         // ── 1. ENCAPSULAMENTO: criando clientes com dados protegidos ──────────
-        System.out.println("── 1. Criando clientes (Encapsulamento) ──");
+        System.out.println("── 1. Criando clientes ──");
         Cliente ana   = new Cliente("Ana Lima",    "12345678901", "ana@email.com");
         Cliente bruno = new Cliente("Bruno Costa", "98765432100", "bruno@email.com");
         Cliente carla = new Cliente("Carla Souza", "11122233344", "carla@email.com");
@@ -37,7 +30,7 @@ public class Main {
         System.out.println("  " + carla);
 
         // ── 2. HERANÇA + POLIMORFISMO: criando diferentes tipos de conta ──────
-        System.out.println("\n── 2. Abrindo contas (Herança + Polimorfismo) ──");
+        System.out.println("\n── 2. Abrindo contas ──");
 
         // Variável do tipo Conta (superclasse) → referencia objetos de subclasses
         // Isso é polimorfismo: a variável "conta" pode ser qualquer tipo de Conta

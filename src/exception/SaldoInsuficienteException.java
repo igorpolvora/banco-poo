@@ -1,13 +1,5 @@
 package exception;
 
-/**
- * ╔══════════════════════════════════════════════════╗
- * ║  CONCEITO: EXCEÇÕES CUSTOMIZADAS                 ║
- * ║  Criamos nossas próprias exceções para           ║
- * ║  comunicar erros de negócio com clareza.         ║
- * ╚══════════════════════════════════════════════════╝
- */
-
 // ─── Saldo insuficiente ──────────────────────────────────────────────────────
 // Estende RuntimeException → unchecked (não precisa declarar no throws)
 public class SaldoInsuficienteException extends RuntimeException {
